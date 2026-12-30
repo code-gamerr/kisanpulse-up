@@ -34,8 +34,8 @@ export function HourlyForecastChart({ hourly }: { hourly: HourlyPoint[] }) {
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
           <ReferenceLine yAxisId="rh" y={80} stroke="#f59e0b" strokeDasharray="4 4" label={{ value: "Blight RH 80%", fill: "#f59e0b", fontSize: 10, position: "insideTopRight" }} />
-          <Area yAxisId="rh" type="monotone" dataKey="humidityPct" name="Humidity (%)" fill="#10b98122" stroke="#10b981" strokeWidth={2} />
-          <Line yAxisId="temp" type="monotone" dataKey="tempC" name="Temp (°C)" stroke="#38bdf8" strokeWidth={2.5} dot={false} />
+          <Area isAnimationActive={false} yAxisId="rh" type="monotone" dataKey="humidityPct" name="Humidity (%)" fill="#10b98128" stroke="#10b981" strokeWidth={2} />
+          <Line isAnimationActive={false} yAxisId="temp" type="monotone" dataKey="tempC" name="Temp (°C)" stroke="#38bdf8" strokeWidth={2.5} dot={false} />
         </ComposedChart>
       </ResponsiveContainer>
     </div>
@@ -60,8 +60,8 @@ export function WaterBalanceChart({ daily }: { daily: DailyPoint[] }) {
             contentStyle={{ backgroundColor: "#0f172a", border: "1px solid #334155", borderRadius: 8, fontSize: 12 }}
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
-          <Bar dataKey="rain" name="Forecast Rain (mm)" fill="#38bdf8" radius={[4, 4, 0, 0]} />
-          <Line type="monotone" dataKey="et0" name="FAO-56 ET0 (mm/day)" stroke="#f59e0b" strokeWidth={2.5} />
+          <Bar isAnimationActive={false} dataKey="rain" name="Forecast Rain (mm)" fill="#38bdf8" radius={[4, 4, 0, 0]} />
+          <Line isAnimationActive={false} type="monotone" dataKey="et0" name="FAO-56 ET0 (mm/day)" stroke="#f59e0b" strokeWidth={2.5} />
         </ComposedChart>
       </ResponsiveContainer>
     </div>
@@ -90,8 +90,8 @@ export function RiverDischargeChart({
             contentStyle={{ backgroundColor: "#0f172a", border: "1px solid #334155", borderRadius: 8, fontSize: 12 }}
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
-          <Area type="monotone" dataKey="discharge" name="River Discharge (m³/s)" fill="#06b6d433" stroke="#06b6d4" strokeWidth={2.5} />
-          <Line type="monotone" dataKey="mean" name="Baseline Mean (m³/s)" stroke="#94a3b8" strokeDasharray="4 4" dot={false} />
+          <Area isAnimationActive={false} type="monotone" dataKey="discharge" name="River Discharge (m³/s)" fill="#06b6d433" stroke="#06b6d4" strokeWidth={2.5} />
+          <Line isAnimationActive={false} type="monotone" dataKey="mean" name="Baseline Mean (m³/s)" stroke="#94a3b8" strokeDasharray="4 4" dot={false} />
         </ComposedChart>
       </ResponsiveContainer>
     </div>

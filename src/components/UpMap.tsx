@@ -27,9 +27,8 @@ export function UpMap({ districts, selectedId, onSelect, lang }: UpMapProps) {
       zoomControl: true,
     });
 
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
       maxZoom: 18,
     }).addTo(map);
 
@@ -61,7 +60,7 @@ export function UpMap({ districts, selectedId, onSelect, lang }: UpMapProps) {
         color: isSelected ? "#ffffff" : color,
         weight: isSelected ? 2.5 : 1.5,
         fillColor: color,
-        fillOpacity: isSelected ? 0.95 : 0.72,
+        fillOpacity: isSelected ? 0.95 : 0.78,
       });
 
       const title = lang === "hi" ? `${d.nameHi} (${d.name})` : d.name;
