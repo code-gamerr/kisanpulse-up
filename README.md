@@ -6,6 +6,7 @@
 - **Track / Arena**: AgriTech & Climate Resilience
 - **Team**: Team Zenith — Arnav Singh (B.Sc. CS, BITS Pilani & Scaler School of Technology)
 - **Live Demo**: https://code-gamerr.github.io/kisanpulse-up/
+- **Presentation**: [View the 9-slide project presentation (PDF)](docs/KisanPulse_UP_HackUP2026.pdf)
 
 ---
 
@@ -23,7 +24,7 @@ Uttar Pradesh is India's largest agricultural producer—accounting for roughly 
 
 ### Key Capabilities
 1. **75-District Interactive GIS Stress Map**: Live Leaflet map covering all 75 districts and 9 official UP Agro-Climatic Zones, color-coded by a composite climate-stress index (thermal stress, disease-favorable humidity, US AQI smog load, and GloFAS river discharge anomaly).
-2. **FAO-56 Penman-Monteith Irrigation Engine**: Computes daily reference evapotranspiration ($ET_0$), vapor pressure deficit (VPD), 7-day crop water demand ($ET_c = K_c 	imes ET_0$), effective rainfall, and exact net irrigation depth in **mm** and **liters/acre**.
+2. **FAO-56 Penman-Monteith Irrigation Engine**: Computes daily reference evapotranspiration ($ET_0$), vapor pressure deficit (VPD), 7-day crop water demand ($ET_c = K_c \times ET_0$), effective rainfall, and exact net irrigation depth in **mm** and **liters/acre**.
 3. **Epidemiological Disease-Pressure Forecaster**: Scans 72-hour hourly temperature, relative humidity, and dew-point spread against crop-specific infection rules (Smith Period Late Blight for Potato, *Puccinia* Rust for Wheat, *Alternaria* for Mustard, Red Rot for Sugarcane, Blast for Paddy, Powdery Mildew for Mango).
 4. **Cold-Chain & Mandi Dispatch Optimizer**: Uses $Q_{10}$ respiration kinetics to calculate safe unrefrigerated ambient transit hours and recommends cold-chamber dispatch windows to each district's major mandi.
 5. **24-Hour Spray & Harvest Window Scorer**: Flags hour-by-hour optimal, caution, and avoid windows based on wind drift (>15–18 km/h), precipitation wash-off, and dense winter fog.
